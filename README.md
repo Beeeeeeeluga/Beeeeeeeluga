@@ -5,6 +5,8 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=beeeeeeeluga" alt="beeeeeeeluga" /></a> </p>
 
+[About me](https://beeeeeeeluga.github.io/)
+
 - 🔭 I’m currently working on [xhakyialk main website](https://xhakyialk.com/)
 
 - 🌱 I’m currently learning **discord.js**
